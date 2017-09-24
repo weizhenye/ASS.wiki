@@ -139,7 +139,7 @@ Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, TertiaryColour, BackCo
 
 * 字段 9.6：__Angle__<br>旋转所基于的原点由 Alignment 定义（为角度）。
 
-* 字段 10：__BorderStyle__<br>边框的样式。`1` 为边框 + 阴影，`3` 为不透明背景。
+* 字段 10：__BorderStyle__<br>边框的样式。`1` 为边框 + 阴影，`3` 为不透明背景。可以被 `\r` 重置。
 
 * 字段 11：__Outline__<br>如果 BorderStyle 为 `1`，它定义了文字边框的像素宽度。常见的值有 `0`、`1`、`2`、`3` 或 `4`。
 
@@ -272,6 +272,8 @@ Marked, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 * __`\fe<字符集>`__<br>指定文字的字符集（字体编码）。通常 `0` 为英文，`1` 为系统默认，`134` 为简体中文，`136` 为繁体中文。<br>*一般字幕文件保存为 Unicode 方式编码如 UTF-8 时，可以忽略该设置。*
 
 * __`\[<颜色序号>]c[&][H]<BBGGRR>[&]`__<br>`<BBGGRR>` 是一个十六进制的 RGB 值，但颜色顺序相反，前导的 0 可以省略。<br>`<颜色序号>` 可选值为 1、2、3 和 4，分别对应单独设置 `PrimaryColour`、`SecondaryColour`、`OutlineColor` 和 `BackColour`，`<颜色序号>` 未写时相当于设置 `PrimaryColour`。写法举例：`\c&HFF0000&`、`\1c&HFF&`、`\2c&HFF00&`、`\3c&HFFFFFF`、`\4cFFFFFF`。<br>*其中的 `&` 和 `H` 按规范应该是要有的，但是如果没有也能正常解析。*
+
+* __`\[<颜色序号>]c`__<br> 当 `c` 后面不跟其他字符时，会设置为当前使用的 `Style` 中定义的对应的值。
 
 * __`\<颜色序号>a[&][H]<AA>[&]`__<br>`<AA>` 是一个十六进制的透明度数值，`00` 为全见，`FF` 为全透明。<br>`<颜色序号>` 含义同上，但这里不能省略。写法举例：`\1a&H80&`、`\2a&H80`、`\3a80`、`\4a&H80&`。<br>*其中的 `&` 和 `H` 按规范应该是要有的，但是如果没有也能正常解析。*
 
