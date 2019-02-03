@@ -6,7 +6,7 @@ Sub Station Alpha 本身是一个 Windows 平台下制作 SSA 格式字幕的软
 
 目前 ASS 字幕制作人员所看到的效果绝大多数都是由 [xy-VSFilter](https://code.google.com/p/xy-vsfilter/) 和 [libass](https://github.com/libass/libass) 渲染的，于是这两个渲染器就成了事实上的标准。
 
-本文档主要是对 ASS specs 的翻译，另外增加了一些规范中没有写但实际有应用的语法说明，以及我在写 ASS.js 的过程中对其的个人理解和注释（在下文中使用*斜体*表示）。
+本文档主要是对 ASS specs 的翻译，另外增加了一些规范中没有写但实际有应用的语法说明，以及我在写 [ASS.js](https://github.com/weizhenye/ASS) 的过程中对其的个人理解和注释（在下文中使用*斜体*表示）。
 
 ## 1. 总体信息
 
