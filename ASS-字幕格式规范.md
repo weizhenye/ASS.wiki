@@ -119,7 +119,7 @@ Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, TertiaryColour, BackCo
 
 * 字段 5：__SecondaryColour__<br>~~在某条字幕为了防止重叠而自动移动时可能会使用该颜色而不是 PrimaryColour 以区分不同的字幕。~~ 事实上并没有这种用法，它主要是用在卡拉 OK 效果中由 SecondaryColour 变为 PrimaryColour。
 
-* 字段 6：~~__TertiaryColour__~~ __OutlineColor__<br>~~在某条字幕为了防止重叠而自动移动时可能会使用该颜色而不是 PrimaryColour 以区分不同的字幕。~~在 ASS 中名称为 OutlineColor，设置字体边框的颜色。
+* 字段 6：~~__TertiaryColour__~~ __OutlineColor__<br>~~在某条字幕为了防止重叠而自动移动时可能会使用该颜色而不是 PrimaryColour 以区分不同的字幕。~~ 在 ASS 中名称为 OutlineColor，设置字体边框的颜色。
 
 * 字段 7：__BackColour__<br>设置字体阴影的颜色。
 
@@ -129,7 +129,7 @@ Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, TertiaryColour, BackCo
 
 * 字段 9.1：__Underline__<br>它定义了文本是否有下划线。`-1` 有，`0` 没有。
 
-* 字段 9.2：__Strikeout__<br>它定义了文本是否有中划线（删除线）。`-1` 有，`0` 没有。`。
+* 字段 9.2：__Strikeout__<br>它定义了文本是否有中划线（删除线）。`-1` 有，`0` 没有。
 
 * 字段 9.3：__ScaleX__<br>修改字体的宽度（为百分数）。
 
