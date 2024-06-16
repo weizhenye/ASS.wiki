@@ -24,4 +24,4 @@ ASS uses `os2.usWinAscent + os2.usWinDescent` for `\fs`, so we can get the formu
 
 However it seems we have no way to get `usWin*` or `unitsPerEm` by CSS, [`text-box-edge`](https://drafts.csswg.org/css-inline/#text-edges) uses [`sTypo*`](https://drafts.csswg.org/css-inline/#ascent-descent), it still doesn't help.
 
-For most fonts, maybe, `usWinAscent + usWinDescent` approximately equals `hhea.Ascender + -hhea.Descender + hhea.LineGap`, so in ASS.js, we can set `font-size: 2048px; line-height: normal;` to get the `clientHeight`, the use `fontSizeInASS / clientHeight * 2048` to get the approximation.
+For most fonts, maybe, `usWinAscent + usWinDescent` approximately equals `hhea.Ascender + -hhea.Descender + hhea.LineGap`, so in ASS.js, we can set `font-size: 2048px; line-height: normal;` to get the `clientHeight`, then use `fontSizeInASS / clientHeight * 2048` to get the approximation.
