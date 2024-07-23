@@ -1,8 +1,10 @@
 `Fontsize` or `\fs` in ASS is not same as `font-size` in CSS, see:
+
 https://github.com/libass/libass/issues/644#issuecomment-1228412302
+
 https://github.com/libass/libass/issues/668#issuecomment-1364554011
 
-There are some [line metrics](https://silnrsi.github.io/FDBP/en-US/Line_Metrics.html#internal-font-line-spacing-settings) in OpenType, using [ttfdump](https://everythingfonts.com/ttfdump) we can get metrics of [Roboto](https://fonts.google.com/specimen/Roboto):
+There are some [line metrics](https://silnrsi.github.io/FDBP/en-US/Line_Metrics.html#internal-font-line-spacing-settings) in OpenType, using [Font Inspector](https://opentype.js.org/font-inspector.html) we can get metrics of [Roboto](https://fonts.google.com/specimen/Roboto):
 * head
 	* unitsPerEm: 2048
 * hhea
