@@ -27,3 +27,9 @@ ASS uses `os2.usWinAscent + os2.usWinDescent` for `\fs`, so we can get the formu
 However it seems we have no way to get `usWin*` or `unitsPerEm` in macOS, [`text-box-edge`](https://drafts.csswg.org/css-inline/#text-edges) uses [`sTypo*`](https://drafts.csswg.org/css-inline/#ascent-descent), it doesn't help.
 
 For most fonts, maybe, `usWinAscent + usWinDescent` approximately equals `hhea.Ascender + -hhea.Descender + hhea.LineGap`, so the result is an approximation.
+
+---
+
+Update:
+
+I found there are [fontBoundingBoxAscent](https://developer.mozilla.org/en-US/docs/Web/API/TextMetrics/fontBoundingBoxAscent) and [fontBoundingBoxDescent](https://developer.mozilla.org/en-US/docs/Web/API/TextMetrics/fontBoundingBoxDescent) in `TextMetrics`, which can simplify the calculation, but it's still not `usWin*` in macOS.
