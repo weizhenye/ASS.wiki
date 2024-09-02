@@ -9,4 +9,4 @@ Here is some differences:
 | `\be` | ✅ | ✅ | ❌ same as `\blur` |
 | `\q3` | ✅ | [❌ same as `\q0`](https://github.com/libass/libass/wiki/ASS-File-Format-Guide#ft_q3) | ❌ same as `\q0` |
 | fadeaway{width,height} | ✅ | [❌](https://github.com/libass/libass/wiki/Differences-between-Libass-and-VSFilters#longstanding-issues) | ✅ |
-| `\k`, `\kf`, `\ko`, `\kt`, `\K` | ✅ | ✅ | 🚧 |
+| `\k`, `\kf`, `\ko`, `\kt`, `\K` | ✅ | ✅ | 🚧 WIP |
