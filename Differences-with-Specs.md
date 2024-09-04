@@ -6,7 +6,7 @@ Here is some differences:
 
 | Feature | VSFilter | libass | ASS.js |
 | - | - | - | - |
-| `\be` | ✅ | ✅ | ❌ same as `\blur` |
+| `\be` | ✅ | [✅ not recommended](https://github.com/libass/libass/wiki/ASS-File-Format-Guide#override-tags) | ❌ same as `\blur` |
 | `\q3` | ✅ | [❌ same as `\q0`](https://github.com/libass/libass/wiki/ASS-File-Format-Guide#ft_q3) | ❌ same as `\q0` |
 | fadeaway{width,height} | ✅ | [❌](https://github.com/libass/libass/wiki/Differences-between-Libass-and-VSFilters#longstanding-issues) | ✅ |
 | `\k`, `\kf`, `\ko`, `\kt`, `\K` | ✅ | ✅ | 🚧 WIP |
