@@ -2,7 +2,7 @@ Nowadays most ASS subtitles are made in Aegisub, which uses libass and xy-vsfilt
 
 It's almost impossible for DOM to render exactly same result in every pixels as VSFilter or libass, ASS.js will provide best efforts to accurate rendering.
 
-Here is some differences:
+Here are some differences:
 
 | Feature | VSFilter | libass | ASS.js |
 | - | - | - | - |
