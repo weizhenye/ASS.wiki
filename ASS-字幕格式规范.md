@@ -93,7 +93,7 @@ Sub Station Alpha 本身是一个 Windows 平台下制作 SSA 格式字幕的软
 * `2`：不换行，`\n` 和 `\N` 强制换行。
 * `3`：和 `0` 一样智能换行，下面的行较长。
 
-`ScaledBorderAndShadow`<br>指定边框宽度与阴影深度是否随着视频分辨率等比例缩放，默认为 `No`。<br>当值为 `No` 时，边框宽度与阴影深度完全按照指定的像素数显示；当值为 `Yes` 时，边框宽度与阴影深度随着实际视频的分辨率同等比例缩放。
+`ScaledBorderAndShadow`<br>指定边框宽度与阴影深度是否随着视频分辨率等比例缩放，默认为 `No`。<br>当值为 `No` 时，边框宽度与阴影深度完全按照指定的像素数显示；当值为 `Yes` 时，边框宽度与阴影深度随着实际视频的分辨率同等比例缩放。<br>建议永远设置为 `Yes`。
 
 `YCbCr Matrix`<br>在 ASS 中颜色是使用 BGR 定义的，而视频中的颜色通常都是 YCbCr 形式存储的。这两者之间有不同的转换方式，该字段就是用于定义如何转换，通常应该与视频本身的配置保持一致。<br>它由 `<range>.<color space>` 两部分组成，前者 range 的可选值为 `TV` 和 `PC`，后者 color space 的可选值为：
 * `601`: BT.601
@@ -102,6 +102,8 @@ Sub Station Alpha 本身是一个 Windows 平台下制作 SSA 格式字幕的软
 * `FCC`
 
 即完整值为 `TV.601` 这样。另外 YCbCr Matrix 还有一个特殊取值 `None`，表示未定义。
+
+`LayoutResX` 和 `LayoutResY`<br>这两个是 [libass](https://github.com/libass/libass/wiki/ASS-File-Format-Guide#layoutresx-and-layoutresy) 引入的新标头，用于指明视频本身的尺寸。边框、绘图、切割、3D 变换等效果会根据 PlayRes 和当前视频尺寸的比例来计算，视频尺寸变化时，渲染效果可能会不一致。设置 LayoutRes 后表示这些效果根据 PlayRes 和 LayoutRes 的比例来计算，视频尺寸变化时不会影响最终的渲染。
 
 ## 4. `[v4 Styles]` 详解
 
